@@ -2,7 +2,7 @@ In the examples below, replace `<shortcut-name>` with the actual name of the key
 
 | Name | Default | Description |
 | --- | --- | --- |
-| `workspace-overview-toggle` | <kbd>&lt;Super&gt;</kbd>+<kbd>w</kbd> | Keybinding to open the workspace overview. |
+| `workspace-overview-toggle` | <kbd>Super</kbd>+<kbd>w</kbd> | Keybinding to open the workspace overview. |
 | `workspace-overview-right` | <kbd>Right</kbd> | Keybinding to move to the right in the workspace overview. |
 | `workspace-overview-left` | <kbd>Left</kbd> | Keybinding to move to the left in the workspace overview. |
 | `workspace-overview-up` | <kbd>Up</kbd> | Keybinding to move up in the workspace overview. |
