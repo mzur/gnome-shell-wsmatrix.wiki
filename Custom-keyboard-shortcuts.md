@@ -1,6 +1,6 @@
 In the examples below, replace `<shortcut-name>` with the actual name of the keyboard shortcuts.
 
-Available shortcuts provided by Workspace Matrix:
+## Available shortcuts provided by Workspace Matrix:
 
 | Name | Default | Description |
 | --- | --- | --- |
@@ -10,19 +10,6 @@ Available shortcuts provided by Workspace Matrix:
 | `workspace-overview-up` | <kbd>Up</kbd> | Move up in the workspace overview. |
 | `workspace-overview-down` | <kbd>Down</kbd> | Move down in the workspace overview. |
 | `workspace-overview-confirm` | <kbd>Return</kbd>, <kbd>Escape</kbd> | Confirm and close the workspace overview. |
-
-Available shortcuts provided by GNOME (selection):
-
-| Name | Default | Description |
-| --- | --- | --- |
-| `switch-to-workspace-right` | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠖</kbd> | Switch to the workspace to the right. |
-| `switch-to-workspace-left` | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠔</kbd> | Switch to the workspace to the left. |
-| `switch-to-workspace-up` | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠕</kbd> | Switch to the workspace above. |
-| `switch-to-workspace-down` | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠗</kbd> | Switch to the workspace below. |
-| `move-to-workspace-right` | <kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠖</kbd> | Move window to the workspace to the right. |
-| `move-to-workspace-left` | <kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠔</kbd> | Move window to the workspace to the left. |
-| `move-to-workspace-up` | <kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠕</kbd> | Move window to the workspace above. |
-| `move-to-workspace-down` | <kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠗</kbd> | Move window to the workspace below. |
 
 **Show the current keyboard shortcut:**
 
@@ -38,3 +25,27 @@ gsettings --schemadir ~/.local/share/gnome-shell/extensions/wsmatrix@martin.zuro
    set org.gnome.shell.extensions.wsmatrix-keybindings <shortcut-name> ['<Shift><Super>o']
 ```
 
+## Available shortcuts provided by GNOME (selection):
+
+| Name | Default | Description |
+| --- | --- | --- |
+| `switch-to-workspace-right` | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠖</kbd> | Switch to the workspace to the right. |
+| `switch-to-workspace-left` | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠔</kbd> | Switch to the workspace to the left. |
+| `switch-to-workspace-up` | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠕</kbd> | Switch to the workspace above. |
+| `switch-to-workspace-down` | <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠗</kbd> | Switch to the workspace below. |
+| `move-to-workspace-right` | <kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠖</kbd> | Move window to the workspace to the right. |
+| `move-to-workspace-left` | <kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠔</kbd> | Move window to the workspace to the left. |
+| `move-to-workspace-up` | <kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠕</kbd> | Move window to the workspace above. |
+| `move-to-workspace-down` | <kbd>Shift</kbd>+<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>🠗</kbd> | Move window to the workspace below. |
+
+**Show the current keyboard shortcut:**
+
+```
+gsettings get org.gnome.desktop.wm.keybindings <shortcut-name>
+```
+
+**Set the keyboard shortcut:**
+
+```
+gsettings set org.gnome.desktop.wm.keybindings <shortcut-name> ['<Shift><Super>o']
+```
