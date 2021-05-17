@@ -13,14 +13,14 @@ In the examples below, replace `<shortcut-name>` with the actual name of the key
 
 **Show the current keyboard shortcut:**
 
-```
+```bash
 gsettings --schemadir ~/.local/share/gnome-shell/extensions/wsmatrix@martin.zurowietz.de/schemas/ \
    get org.gnome.shell.extensions.wsmatrix-keybindings <shortcut-name>
 ```
 
 **Set the keyboard shortcut:**
 
-```
+```bash
 gsettings --schemadir ~/.local/share/gnome-shell/extensions/wsmatrix@martin.zurowietz.de/schemas/ \
    set org.gnome.shell.extensions.wsmatrix-keybindings <shortcut-name> ['<Shift><Super>o']
 ```
@@ -40,12 +40,28 @@ gsettings --schemadir ~/.local/share/gnome-shell/extensions/wsmatrix@martin.zuro
 
 **Show the current keyboard shortcut:**
 
-```
+```bash
 gsettings get org.gnome.desktop.wm.keybindings <shortcut-name>
 ```
 
 **Set the keyboard shortcut:**
 
-```
+```bash
 gsettings set org.gnome.desktop.wm.keybindings <shortcut-name> ['<Shift><Super>o']
+```
+
+## Reset default keyboard shortcuts:
+
+In case all or some of the keybindings are not working, run the below statements to re-assign all switch/move workspaces keybindings to the default bindings mentioned above `<Ctrl><Alt>Arrow`
+
+```bash
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-left "['<Control><Alt>Left']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-right "['<Control><Alt>Right']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-up "['<Control><Alt>Up']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-down "['<Control><Alt>Down']"
+
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-left "['<Control><Shift><Alt>Left']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-right "['<Control><Shift><Alt>Right']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-up "['<Control><Shift><Alt>Up']"
+gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-down "['<Control><Shift><Alt>Down']"
 ```
