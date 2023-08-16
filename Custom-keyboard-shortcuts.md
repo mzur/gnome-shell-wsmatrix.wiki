@@ -22,7 +22,7 @@ gsettings --schemadir ~/.local/share/gnome-shell/extensions/wsmatrix@martin.zuro
 
 ```bash
 gsettings --schemadir ~/.local/share/gnome-shell/extensions/wsmatrix@martin.zurowietz.de/schemas/ \
-   set org.gnome.shell.extensions.wsmatrix-keybindings <shortcut-name> ['<Shift><Super>o']
+   set org.gnome.shell.extensions.wsmatrix-keybindings <shortcut-name> "['<Shift><Super>o']"
 ```
 
 ## Available shortcuts provided by GNOME (selection):
@@ -47,7 +47,7 @@ gsettings get org.gnome.desktop.wm.keybindings <shortcut-name>
 **Set the keyboard shortcut:**
 
 ```bash
-gsettings set org.gnome.desktop.wm.keybindings <shortcut-name> ['<Shift><Super>o']
+gsettings set org.gnome.desktop.wm.keybindings <shortcut-name> "['<Shift><Super>o']"
 ```
 
 ## Reset default keyboard shortcuts:
